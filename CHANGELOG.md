@@ -8,6 +8,8 @@ and this project adheres to
 
 ## [Unreleased]
 
+## [v0.1.8] - 2026-12-06
+
 ### Added
 
 - Add a `dvoratt(1)` user manual covering the TUI controls and session output.
@@ -30,6 +32,7 @@ and this project adheres to
 - Reduce crate-level rustdocs to a short README link instead of duplicating the
   user documentation.
 - Update the README and CI test script for the Makefile and library target.
+- Bump dependencies (patch and minor updates).
 
 ### Removed
 
@@ -156,7 +159,8 @@ and this project adheres to
 - Struggle combination tracking
 - Fastest/slowest word statistics
 
-[Unreleased]: https://github.com/graelo/dvoratt/compare/v0.1.7...HEAD
+[Unreleased]: https://github.com/graelo/dvoratt/compare/v0.1.8...HEAD
+[v0.1.8]: https://github.com/graelo/dvoratt/compare/v0.1.7...v0.1.8
 [v0.1.7]: https://github.com/graelo/dvoratt/compare/v0.1.6...v0.1.7
 [v0.1.6]: https://github.com/graelo/dvoratt/compare/v0.1.5...v0.1.6
 [v0.1.5]: https://github.com/graelo/dvoratt/compare/v0.1.4...v0.1.5
