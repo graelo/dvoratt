@@ -8,6 +8,8 @@ and this project adheres to
 
 ## [Unreleased]
 
+## [0.1.9] - 2026-12-09
+
 ### Changed
 
 - Update `chacha20` to 0.10.2, replacing the yanked 0.10.0 in the lock
@@ -169,7 +171,8 @@ and this project adheres to
 - Struggle combination tracking
 - Fastest/slowest word statistics
 
-[Unreleased]: https://github.com/graelo/dvoratt/compare/v0.1.8...HEAD
+[Unreleased]: https://github.com/graelo/dvoratt/compare/v0.1.9...HEAD
+[0.1.9]: https://github.com/graelo/dvoratt/compare/v0.1.8...v0.1.9
 [v0.1.8]: https://github.com/graelo/dvoratt/compare/v0.1.7...v0.1.8
 [v0.1.7]: https://github.com/graelo/dvoratt/compare/v0.1.6...v0.1.7
 [v0.1.6]: https://github.com/graelo/dvoratt/compare/v0.1.5...v0.1.6
