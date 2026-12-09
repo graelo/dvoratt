@@ -8,6 +8,11 @@ and this project adheres to
 
 ## [Unreleased]
 
+### Security
+
+- Update `serde_json` to 1.0.157, resolving RUSTSEC-2026-0649,
+  RUSTSEC-2026-0650, and RUSTSEC-2026-0659.
+
 ## [v0.1.8] - 2026-12-06
 
 ### Added
