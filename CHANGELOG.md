@@ -8,6 +8,11 @@ and this project adheres to
 
 ## [Unreleased]
 
+### Changed
+
+- Update `chacha20` to 0.10.2, replacing the yanked 0.10.0 in the lock
+  file.
+
 ### Security
 
 - Update `serde_json` to 1.0.157, resolving RUSTSEC-2026-0649,
